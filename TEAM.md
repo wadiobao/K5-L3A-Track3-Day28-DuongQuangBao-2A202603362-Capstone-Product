@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Dương Quang Bảo (Làm cá nhân đảm nhiệm toàn bộ vai P1–P5; mã học viên đầy đủ `2A202603362`)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): `DUONGQUANGBAO`
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Dương Quang Bảo | 202603362 | P1 | Trưởng hợp đồng: `starter/contracts.py`; kiểm 5 ranh giới × ca đúng, thiếu, độc |
+| Dương Quang Bảo | 202603362 | P2 | Trưởng đo: `starter/full_chain.py`, `starter/compare.py`; pass@1, pass^3, Wilson CI, McNemar |
+| Dương Quang Bảo | 202603362 | P3 | Trưởng quy lỗi: `starter/attribution.py`; bảng nhãn MECE trước/sau và ưu tiên `first_fix` |
+| Dương Quang Bảo | 202603362 | P4 | Trưởng sửa sản phẩm: `product/*.py`; vá tuần tự B1–B5, xử lý 5 nhóm ca biên T1–T5 và ST2 |
+| Dương Quang Bảo | 202603362 | P5 | Trưởng hồ sơ, cổng sẵn sàng & ST1: `starter/readiness.py`, `submission/*`, `stretch/*`, giữ tag |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

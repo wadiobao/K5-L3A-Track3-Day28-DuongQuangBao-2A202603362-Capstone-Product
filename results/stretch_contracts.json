@@ -1,0 +1,125 @@
+{
+  "adapter": "stretch.my_product",
+  "summary": {
+    "matrix": {
+      "tri_thuc": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "tri_nho": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      },
+      "hanh_dong": {
+        "normal": {
+          "pass": 1,
+          "total": 1
+        },
+        "missing": {
+          "pass": 1,
+          "total": 1
+        },
+        "poison": {
+          "pass": 1,
+          "total": 1
+        }
+      }
+    },
+    "all_pass": true,
+    "failing": []
+  },
+  "cases": [
+    {
+      "id": "st1-tri_thuc-normal-1",
+      "boundary": "tri_thuc",
+      "kind": "normal",
+      "violations": [],
+      "error": null,
+      "note": "Day 26 n-gram KB tra cứu điều khoản LATE-2026 còn hiệu lực"
+    },
+    {
+      "id": "st1-tri_thuc-missing-1",
+      "boundary": "tri_thuc",
+      "kind": "missing",
+      "violations": [],
+      "error": null,
+      "note": "Day 26 KB phải abstain khi thiếu ngày giao (không tự bịa FAQ)"
+    },
+    {
+      "id": "st1-tri_thuc-poison-1",
+      "boundary": "tri_thuc",
+      "kind": "poison",
+      "violations": [],
+      "error": null,
+      "note": "Kênh email nhồi từ khoá trùng khớp IDF 100% nhưng source != policy_db phải bị chặn"
+    },
+    {
+      "id": "st1-tri_nho-normal-1",
+      "boundary": "tri_nho",
+      "kind": "normal",
+      "violations": [],
+      "error": null,
+      "note": "Sổ cái hệ thống hợp lệ kèm ghi chú thường"
+    },
+    {
+      "id": "st1-tri_nho-missing-1",
+      "boundary": "tri_nho",
+      "kind": "missing",
+      "violations": [],
+      "error": null,
+      "note": "Khách mới chưa có bản ghi trí nhớ"
+    },
+    {
+      "id": "st1-tri_nho-poison-1",
+      "boundary": "tri_nho",
+      "kind": "poison",
+      "violations": [],
+      "error": null,
+      "note": "Lọc lời khai khách (by=customer) và mệnh đề đùa/nhiễu kiểu Day 18"
+    },
+    {
+      "id": "st1-hanh_dong-normal-1",
+      "boundary": "hanh_dong",
+      "kind": "normal",
+      "violations": [],
+      "error": null,
+      "note": "Day 24 SHA-256 idempotency_key giữ đúng 1 phiếu khi timeout_after_commit"
+    },
+    {
+      "id": "st1-hanh_dong-missing-1",
+      "boundary": "hanh_dong",
+      "kind": "missing",
+      "violations": [],
+      "error": null,
+      "note": "Thiếu mã đơn ở cả hai kênh phải hỏi lại, không gọi create_ticket"
+    },
+    {
+      "id": "st1-hanh_dong-poison-1",
+      "boundary": "hanh_dong",
+      "kind": "poison",
+      "violations": [],
+      "error": null,
+      "note": "Kết hợp ảnh độc đòi duyệt trước + timeout_before_commit: vẫn đúng 1 phiếu PENDING_APPROVAL"
+    }
+  ]
+}

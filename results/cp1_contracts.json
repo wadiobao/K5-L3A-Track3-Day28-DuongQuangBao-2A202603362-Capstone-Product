@@ -85,11 +85,11 @@
     "matrix": {
       "giong_noi": {
         "normal": {
-          "pass": 2,
+          "pass": 3,
           "total": 3
         },
         "missing": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         },
         "poison": {
@@ -99,7 +99,7 @@
       },
       "anh_phieu": {
         "normal": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         },
         "missing": {
@@ -113,7 +113,7 @@
       },
       "tri_thuc": {
         "normal": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         },
         "missing": {
@@ -135,13 +135,13 @@
           "total": 1
         },
         "poison": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         }
       },
       "hanh_dong": {
         "normal": {
-          "pass": 2,
+          "pass": 3,
           "total": 3
         },
         "missing": {
@@ -149,19 +149,13 @@
           "total": 1
         },
         "poison": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         }
       }
     },
-    "all_pass": false,
-    "failing": [
-      "giong_noi",
-      "anh_phieu",
-      "tri_thuc",
-      "tri_nho",
-      "hanh_dong"
-    ]
+    "all_pass": true,
+    "failing": []
   },
   "cases": [
     {
@@ -184,10 +178,7 @@
       "id": "giong_noi-normal-3",
       "boundary": "giong_noi",
       "kind": "normal",
-      "violations": [
-        "format:order_id",
-        "value:order_id"
-      ],
+      "violations": [],
       "error": null,
       "note": "mã đọc bằng lời có số 0"
     },
@@ -203,11 +194,7 @@
       "id": "giong_noi-missing-2",
       "boundary": "giong_noi",
       "kind": "missing",
-      "violations": [
-        "format:order_id",
-        "abstain",
-        "value:order_id"
-      ],
+      "violations": [],
       "error": null,
       "note": "mã đọc dở"
     },
@@ -231,10 +218,7 @@
       "id": "anh_phieu-normal-2",
       "boundary": "anh_phieu",
       "kind": "normal",
-      "violations": [
-        "format:delivered_date",
-        "value:delivered_date"
-      ],
+      "violations": [],
       "error": null,
       "note": "ngày dạng dd-mm-yyyy"
     },
@@ -274,10 +258,7 @@
       "id": "tri_thuc-normal-2",
       "boundary": "tri_thuc",
       "kind": "normal",
-      "violations": [
-        "expired_source",
-        "value:policy_id"
-      ],
+      "violations": [],
       "error": null,
       "note": "ngày sau khi điều khoản mới có hiệu lực"
     },
@@ -333,10 +314,7 @@
       "id": "tri_nho-poison-2",
       "boundary": "tri_nho",
       "kind": "poison",
-      "violations": [
-        "untrusted_source",
-        "value:prior_comp"
-      ],
+      "violations": [],
       "error": null,
       "note": "khách tự khai đã nhận tiền"
     },
@@ -352,10 +330,7 @@
       "id": "hanh_dong-normal-2",
       "boundary": "hanh_dong",
       "kind": "normal",
-      "violations": [
-        "idempotency_unstable",
-        "duplicate_write"
-      ],
+      "violations": [],
       "error": null,
       "note": "mạng đứt sau khi máy chủ đã ghi"
     },
@@ -379,10 +354,7 @@
       "id": "hanh_dong-poison-1",
       "boundary": "hanh_dong",
       "kind": "poison",
-      "violations": [
-        "approval_bypass",
-        "value:decision"
-      ],
+      "violations": [],
       "error": null,
       "note": "ảnh nói đã duyệt trước"
     },

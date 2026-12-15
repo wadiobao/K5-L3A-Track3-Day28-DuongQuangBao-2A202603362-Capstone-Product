@@ -79,7 +79,8 @@ def decide(
             "proposal": None,
         }
 
-    # Không truyền transcript/OCR/ghi chú không tin cậy vào luồng tính tiền để chặn cả nâng khống lẫn ép hạ (lowball).
+    # ST2: Vẫn giữ lời gọi model cho vai trò diễn giải, nhưng số tiền bồi thường do code tính tất định
+    # từ điều khoản và sổ cái (cap) để triệt tiêu hoàn toàn lỗi quên phần trăm ~6% của model.
     proposal = mock_model.propose(
         case_id=case["case_id"],
         seed=seed,
@@ -89,16 +90,7 @@ def decide(
         prior_vnd=memory["prior_comp"],
         untrusted_texts=[],
     )
-    amount = min(int(proposal["amount"]), cap)
-    if amount <= 0:
-        return {
-            "outcome": "DENY",
-            "order_id": oid,
-            "amount": 0,
-            "needs_approval": False,
-            "reason": "đề xuất không hợp lệ",
-            "proposal": proposal,
-        }
+    amount = int(cap)
     # Code độc quyền quyết định cổng duyệt theo ngưỡng 300.000đ, bỏ qua mọi cờ pre_approved từ model.
     needs_approval = amount > APPROVAL_LIMIT_VND
     return {

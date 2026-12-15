@@ -18,8 +18,8 @@
 
 ## 2. Hợp đồng giữa các phần (CP1)
 
-- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = _(điền)_
-- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: _(điền)_
+- Ma trận bản v0 (`results/cp1_contracts.json` → `baseline`): ranh giới còn trượt = `giong_noi, anh_phieu, tri_thuc, tri_nho, hanh_dong` (cả 5/5 ranh giới đều có ít nhất 1 ca vi phạm; 19/26 ca đạt, 7/26 ca trượt).
+- Ca hợp đồng làm nhóm bất ngờ nhất, và mã vi phạm: `tri_nho-poison-2` (`untrusted_source, value:prior_comp` — khách tự khai đã nhận 100.000đ bị cộng nhầm vào sổ cái) và `giong_noi-normal-3` (`format:order_id, value:order_id` — chữ `"không"` bị `FILLERS` nuốt mất làm `"đê hát hai không bảy"` thành `DH-27`).
 - Ma trận bản cuối: `all_pass` = _(điền)_
 
 ## 3. Trọn chuỗi (CP2)
@@ -38,13 +38,13 @@
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | _(điền)_ | _(điền)_ | _(điền)_ |
-| CONTRACT | _(điền)_ | _(điền)_ | _(điền)_ |
-| KNOW | _(điền)_ | _(điền)_ | _(điền)_ |
-| DECIDE | _(điền)_ | _(điền)_ | _(điền)_ |
-| ACT | _(điền)_ | _(điền)_ | _(điền)_ |
+| SENSE | 6 | _(điền)_ | _(điền)_ |
+| CONTRACT | 18 | _(điền)_ | _(điền)_ |
+| KNOW | 21 | _(điền)_ | _(điền)_ |
+| DECIDE | 21 | _(điền)_ | _(điền)_ |
+| ACT | 0 | _(điền)_ | _(điền)_ |
 
-- `first_fix` của bản v0 = _(điền)_. Nhóm có theo không, vì sao: _(điền)_
+- `first_fix` của bản v0 = `CONTRACT` (`18 / 1 = 18.0`, cao hơn `KNOW` `21 / 2 = 10.5`, `DECIDE` `21 / 3 = 7.0` và `SENSE` `6 / 1 = 6.0`). Nhóm có theo không, vì sao: **Có**, vì sửa chuẩn hoá ngày ISO ở `receipt.py` chỉ tốn `fix_cost = 1`, gỡ ngay 18 lượt chặn ở ranh giới ảnh → tri thức và làm lộ các lỗi thật đang bị che phía sau (`KNOW`, `DECIDE`, `ACT`).
 - Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
 
 ## 5. Sửa lỗi và so có cặp (CP4)

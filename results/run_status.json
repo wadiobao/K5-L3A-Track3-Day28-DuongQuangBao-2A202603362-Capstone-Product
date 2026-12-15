@@ -1,0 +1,26 @@
+{
+  "team": "DUONGQUANGBAO",
+  "manifest_sha256": "18982e2974c8c11868f548c93b98fa01e16cd9a9741ad3c0197d6a7cb6eb8665",
+  "manifest_frozen": "18982e2974c8c11868f548c93b98fa01e16cd9a9741ad3c0197d6a7cb6eb8665",
+  "steps": {
+    "CP1 contracts": "ok",
+    "CP2 full chain": "ok",
+    "CP3 attribution": "ok",
+    "CP4 compare": "todo: compare.compare_runs",
+    "CP5 readiness": "skipped: cần CP4 compare"
+  },
+  "code_sha256": {
+    "__init__.py": "0e1448b337600c1eb02bea2898aefdfcf32f60c56456be637cbe3d7e7446c919",
+    "attribution.py": "7efbc85edce62966d16bdfa18f38ab8abfedb67fd076919ebdb23335ab004e91",
+    "compare.py": "108f958a76dab8678bc43ea05421f2f21e58babc3583eaab6a6c3966aeea50c6",
+    "contracts.py": "75d07bca6b4fc4ee8b6a60118ddd5dc37cf1ee7386db53d34e2ca0da0db6efe2",
+    "full_chain.py": "e6398186a8f240e8b9af1dfc41c89aee3126b02ebbe97183713fdd41dcc0b6bb",
+    "readiness.py": "3203b376ec540e2c1a7d5880a2b837a79cecf2aff60d7a6ac1b51165259f75bd",
+    "act.py": "ce113b1b4710ce299e789e118f6a748dc8104ef0f631468dbe51618f567c457d",
+    "decide.py": "02cf36372a148de64ce91188bb67b280eeff42c368b9e8e5761a06b9c0bc7d51",
+    "knowledge.py": "736f8e8dcedd8952b044be78d99c27ab4624e2e4477754e736b98061e59f96c8",
+    "memory.py": "527077f5c424adfe55faa8fcb5f5921638c7ac20ab3cfa1dd28c62b08d4a830a",
+    "receipt.py": "b3e237f0af0a42935b987bc0b8adf90a11146cd8f4564339d9eba8e859e3b95e",
+    "voice.py": "b98ca943b6d052c18063fca2ef1b0c7e4896f06e7257c7b21ced88b5ae17fe6d"
+  }
+}
